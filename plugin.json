@@ -1,0 +1,37 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "automated-enterprise",
+  "displayName": "Automated Enterprise",
+  "version": "1.0.0",
+  "description": "Financial-grade multi-agent governance kernel implementing Maker-Checker separation of duties, a 5-node adversarial topology, blind parallel Red Team audits, bounded fix caps, and pluggable AGENTS.md Policy Cartridges.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Bootstrap Automated Enterprise governance in this workspace and generate an AGENTS.md Policy Cartridge",
+    "Run the S1 Opportunity Miner and S2 4D Strategy Gate on a new market hypothesis",
+    "Execute the full Maker-Checker pipeline with parallel blind Red Team review and J1 final adjudication"
+  ],
+  "category": [
+    "Developer Tools",
+    "AI Agents",
+    "Governance & Security"
+  ],
+  "author": {
+    "name": "PerryHKG",
+    "url": "https://github.com/PerryHKG"
+  },
+  "homepage": "https://github.com/PerryHKG/automated-enterprise",
+  "repository": "https://github.com/PerryHKG/automated-enterprise",
+  "license": "MIT",
+  "keywords": [
+    "governance",
+    "multi-agent",
+    "maker-checker",
+    "red-team",
+    "risk-gate",
+    "separation-of-duties",
+    "policy-cartridge",
+    "antigravity-plugin",
+    "compliance",
+    "circuit-breaker"
+  ]
+}
